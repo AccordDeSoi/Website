@@ -22,6 +22,7 @@
 #soins img {
     height: auto;
     min-width: 200px;
+    max-height: 400px;
     width: 100%;
     object-fit: contain;
 }
